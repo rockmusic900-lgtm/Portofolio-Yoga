@@ -724,11 +724,11 @@ export default function DotaArena() {
             </div>
             <div className="min-w-0">
               <p className="font-display text-xs font-bold tracking-[0.04em] text-[#F7F1E1]">
-                Wanna see the game?{" "}
-                <span className="text-signal">Use laptop instead</span>
+                Interactive 3D Map ·{" "}
+                <span className="text-signal">Best on Desktop</span>
               </p>
               <p className="mt-0.5 text-[11px] leading-snug text-[#C8AA6E]/90">
-                Playable 3D Dota 2 map runs on laptop &amp; desktop · Full CV &amp; stations below.
+                Open on a laptop or desktop for the full playable 3D experience — full profile &amp; stations are ready below.
               </p>
             </div>
           </div>
