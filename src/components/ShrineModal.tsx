@@ -220,21 +220,28 @@ export default function ShrineModal({
                     href={PROFILE.contact.linkedinHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`flex items-center justify-center gap-2 bg-signal px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-canvas transition-opacity hover:opacity-90 ${
-                      cvUnlocked ? "" : "sm:col-span-2"
-                    }`}
+                    className="flex items-center justify-center gap-2 bg-signal px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-canvas transition-opacity hover:opacity-90"
                   >
                     <span>Open LinkedIn</span>
+                    <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                  <a
+                    href={PROFILE.contact.jobstreetHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 border border-sky-400/60 bg-sky-400/10 px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-sky-300 transition-colors hover:bg-sky-400 hover:text-canvas"
+                  >
+                    <span>Open JobStreet</span>
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
                   {cvUnlocked && (
                     <a
                       href="/Yoga_Fadli_Permana_CV.pdf"
                       download="Yoga_Fadli_Permana_CV.pdf"
-                      className="flex items-center justify-center gap-2 border border-[#C8AA6E]/60 bg-[#C8AA6E]/10 px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#F5D68E] transition-colors hover:bg-[#C8AA6E] hover:text-canvas"
+                      className="flex items-center justify-center gap-2 border border-[#C8AA6E]/60 bg-[#C8AA6E]/10 px-4 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#F5D68E] transition-colors hover:bg-[#C8AA6E] hover:text-canvas sm:col-span-2"
                     >
                       <Download className="h-3.5 w-3.5" />
-                      <span>Download CV</span>
+                      <span>Download CV (PDF)</span>
                     </a>
                   )}
                   <button

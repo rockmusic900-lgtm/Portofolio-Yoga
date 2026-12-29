@@ -63,6 +63,8 @@ export const PROFILE = {
     whatsappHref: "https://wa.me/6289689154365",
     linkedinDisplay: "linkedin.com/in/yoga-fadli-permana",
     linkedinHref: "https://www.linkedin.com/in/yoga-fadli-permana",
+    jobstreetDisplay: "id.jobstreet.com/id/profiles/yogafadli-permana-grrncmktlw",
+    jobstreetHref: "https://id.jobstreet.com/id/profiles/yogafadli-permana-grrncmktlw",
   },
   metrics: [
     {

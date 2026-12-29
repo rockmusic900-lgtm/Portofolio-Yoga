@@ -196,15 +196,26 @@ export default function QuickResumeModal({
                 </a>
               </div>
 
-              <a
-                href={PROFILE.contact.linkedinHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-ink px-4 py-2 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-canvas transition-colors hover:bg-signal"
-              >
-                <span>LinkedIn</span>
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
+              <div className="flex items-center gap-2">
+                <a
+                  href={PROFILE.contact.jobstreetHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 border border-sky-400/50 bg-sky-400/10 px-3.5 py-2 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-sky-300 transition-colors hover:bg-sky-400 hover:text-canvas"
+                >
+                  <span>JobStreet</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+                <a
+                  href={PROFILE.contact.linkedinHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 bg-ink px-4 py-2 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-canvas transition-colors hover:bg-signal"
+                >
+                  <span>LinkedIn</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              </div>
             </div>
           </motion.div>
         </div>

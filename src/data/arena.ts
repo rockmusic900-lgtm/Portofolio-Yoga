@@ -176,7 +176,7 @@ export const ARENA_SHRINES: ArenaShrine[] = [
     title: "Direct Contact & Recruitment",
     subtitle: "Fastest Channels to Reach Yoga",
     hoverSummary:
-      "Direct LinkedIn, copy email & WhatsApp (+62 896-8915-4365) — finish 6/6 to unlock CV PDF.",
+      "Direct LinkedIn, JobStreet, copy email & WhatsApp (+62 896-8915-4365) — finish 6/6 to unlock CV PDF.",
     zone: "RUNE PORTAL · CONNECT",
     statBadge: "DIRECT LINK",
     xpReward: "+MAX XP",
